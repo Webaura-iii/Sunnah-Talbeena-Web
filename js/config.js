@@ -1,2 +1,2 @@
-/* Set these before launch. WhatsApp number must include country code and digits only. */
-window.SUNNAH_CONFIG={whatsappNumber:"91XXXXXXXXXX",instagramUrl:"",contactEmail:"",productName:"SUNNAH Original Talbeena"};
+/* SUNNAH contact and ordering settings */
+window.SUNNAH_CONFIG={whatsappNumber:"919359648859",instagramUrl:"https://www.instagram.com/its.mubs_13/",contactEmail:"mubashsherakhan13@gmail.com",productName:"SUNNAH Original Talbeena",address:"Usmaniya Colony, Bhusawal, Maharashtra, India"};
